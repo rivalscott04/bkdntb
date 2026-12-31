@@ -4,6 +4,44 @@
                 <div class="rev_slider fullwidthabanner" id="rev_slider_one" data-version="5.4.1">
                     <ul>
 
+                    
+                        <li data-description="Slide Description" data-easein="default" data-easeout="default" data-fsmasterspeed="1500" data-fsslotamount="7" data-fstransition="fade" data-hideafterloop="0" data-hideslideonmobile="off" data-index="rs-1688" data-masterspeed="default"
+                            data-param1="" data-param10="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-rotate="0" data-saveperformance="off" data-slotamount="default" data-thumb="<?php echo base_url().'assets/'?>images/slides/ki2026.jpg"
+                            data-title="Slide Title" data-transition="parallaxvertical">
+
+                            <img alt="" class="rev-slidebg" data-bgfit="cover" data-bgparallax="10" data-bgposition="center center" data-bgrepeat="no-repeat" data-no-retina="" src="<?php echo base_url().'assets/'?>images/slides/ki2026.jpg">
+
+                            <div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[0,0,0,0]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['900','800','500','400']" data-whitespace="normal"
+                                data-hoffset="['15','15','15','15']" data-voffset="['-145','-100','-100','-90']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames='[{"from":"y:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:0px;y:0px;s:inherit;e:inherit;","speed":1500,"to":"o:1;","delay":1000,"ease":"Power3.easeInOut"},{"delay":"wait","speed":1000,"to":"auto:auto;","mask":"x:0;y:0;s:inherit;e:inherit;","ease":"Power3.easeInOut"}]'
+                                style="z-index: 7; white-space: nowrap;">
+                                <div class="slide-content left-slide">
+                                    <div class="big-title">
+                                   Puncak Anugerah KIP Tahun 2026<br>BKD NTB Catatkan Lonjakan Nilai <br>& Raih Predikat Informatif
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[0,0,0,0]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['900','800','500','400']" data-whitespace="normal"
+                                data-hoffset="['15','15','15','15']" data-voffset="['-55','15','-5','0']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames='[{"from":"y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:0px;y:0px;s:inherit;e:inherit;","speed":1500,"to":"o:1;","delay":1500,"ease":"Power3.easeInOut"},
+                        {"delay":"wait","speed":1000,"to":"auto:auto;","mask":"x:0;y:0;s:inherit;e:inherit;","ease":"Power3.easeInOut"}]' style="z-index: 7; white-space: nowrap;">
+                                <div class="slide-content left-slide">
+                                   <div class="text"><br>Komisi Informasi (KI) Provinsi NTB resmi menyampaikan hasil Monitoring Evaluasi Keterbukaan Informasi Publik Tahun 2026 pada puncak acara Anugerah Keterbukaan Informasi Publik Provinsi NTB. 
+</div>
+                                </div>
+                            </div>
+                            <div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[0,0,0,0]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['900','800','500','400']" data-whitespace="normal"
+                                data-hoffset="['15','15','15','15']" data-voffset="['35','115','90','90']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames='[{"from":"y:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:0px;y:0px;s:inherit;e:inherit;","speed":1500,"to":"o:1;","delay":1500,"ease":"Power3.easeInOut"},{"delay":"wait","speed":1000,"to":"auto:auto;","mask":"x:0;y:0;s:inherit;e:inherit;","ease":"Power3.easeInOut"}]'
+                                style="z-index: 7; white-space: nowrap;">
+                                <div class="slide-content left-slide">
+                                    <div class="btn-box">
+                                       <br>   <a class="btn-one" href="https://bkd.ntbprov.go.id/berita/puncak-anugerah-kip-tahun-2026-bkd-ntb-catatkan-lonjakan-nilai-9970-makin-transparan-raih-predikat-informatif">Selengkapnya<span class="flaticon-next"></span></a>
+                                 
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+
+
                  
                           <li data-description="Slide Description" data-easein="default" data-easeout="default" data-fsmasterspeed="1500" data-fsslotamount="7" data-fstransition="fade" data-hideafterloop="0" data-hideslideonmobile="off" data-index="rs-1688" data-masterspeed="default"
                             data-param1="" data-param10="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-rotate="0" data-saveperformance="off" data-slotamount="default" data-thumb="<?php echo base_url().'assets/'?>images/slides/hutntb.jpg"
@@ -39,43 +77,6 @@
                             </div>
 
                         </li>
-
-<!-- 
-                        <li data-description="Slide Description" data-easein="default" data-easeout="default" data-fsmasterspeed="1500" data-fsslotamount="7" data-fstransition="fade" data-hideafterloop="0" data-hideslideonmobile="off" data-index="rs-1688" data-masterspeed="default"
-                            data-param1="" data-param10="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-rotate="0" data-saveperformance="off" data-slotamount="default" data-thumb="<?php echo base_url().'assets/'?>images/slides/korpri.jpg"
-                            data-title="Slide Title" data-transition="parallaxvertical">
-
-                            <img alt="" class="rev-slidebg" data-bgfit="cover" data-bgparallax="10" data-bgposition="center center" data-bgrepeat="no-repeat" data-no-retina="" src="<?php echo base_url().'assets/'?>images/slides/korpri.jpg">
-
-                            <div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[0,0,0,0]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['900','800','500','400']" data-whitespace="normal"
-                                data-hoffset="['15','15','15','15']" data-voffset="['-145','-100','-100','-90']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames='[{"from":"y:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:0px;y:0px;s:inherit;e:inherit;","speed":1500,"to":"o:1;","delay":1000,"ease":"Power3.easeInOut"},{"delay":"wait","speed":1000,"to":"auto:auto;","mask":"x:0;y:0;s:inherit;e:inherit;","ease":"Power3.easeInOut"}]'
-                                style="z-index: 7; white-space: nowrap;">
-                                <div class="slide-content left-slide">
-                                    <div class="big-title">
-                                   Uji Publik 5 Besar ASN NTB Awards 2026<br>Masyarakat Diajak Ikut Mengawal Seleksi
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[0,0,0,0]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['900','800','500','400']" data-whitespace="normal"
-                                data-hoffset="['15','15','15','15']" data-voffset="['-55','15','-5','0']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames='[{"from":"y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:0px;y:0px;s:inherit;e:inherit;","speed":1500,"to":"o:1;","delay":1500,"ease":"Power3.easeInOut"},
-                        {"delay":"wait","speed":1000,"to":"auto:auto;","mask":"x:0;y:0;s:inherit;e:inherit;","ease":"Power3.easeInOut"}]' style="z-index: 7; white-space: nowrap;">
-                                <div class="slide-content left-slide">
-                                   <div class="text"><br>Setelah melewati seleksi tahap sebelumnya, para peserta yang dinyatakan lolos kini menghadapi uji publik. Sebanyak 35 aparatur sipil negara (ASN) dari tujuh kategori mendapatkan kesempatan untuk memperkenalkan rekam jejak, profil, serta kiprah pengabdiannya kepada masyarakat. 
-</div>
-                                </div>
-                            </div>
-                            <div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[0,0,0,0]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['900','800','500','400']" data-whitespace="normal"
-                                data-hoffset="['15','15','15','15']" data-voffset="['35','115','90','90']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames='[{"from":"y:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:0px;y:0px;s:inherit;e:inherit;","speed":1500,"to":"o:1;","delay":1500,"ease":"Power3.easeInOut"},{"delay":"wait","speed":1000,"to":"auto:auto;","mask":"x:0;y:0;s:inherit;e:inherit;","ease":"Power3.easeInOut"}]'
-                                style="z-index: 7; white-space: nowrap;">
-                                <div class="slide-content left-slide">
-                                    <div class="btn-box">
-                                       <br>   <a class="btn-one" href="https://bkd.ntbprov.go.id/berita/uji-publik-5-besar-asn-ntb-awards-2026-masyarakat-diajak-ikut-mengawal-seleksi">Selengkapnya<span class="flaticon-next"></span></a>
-                                 
-                                    </div>
-                                </div>
-                            </div>
-
-                        </li> -->
 
 
                       
@@ -212,15 +213,38 @@
                     <div class="col-xl-12">
                         <div class="project-carousel-v2 owl-carousel owl-theme">
 
-                        <!--Start single project style1-->
+
+                         <!--Start single project style1-->
                             <div class="single-project-style2">
                                 <div class="img-holder">
-                                    <a href="/manajementalenta"><img src="<?php echo base_url().'assets/'?>images/konten/77.jpg" alt="Awesome Image"></a>
+                                    <a href="#"><img src="<?php echo base_url().'assets/'?>images/konten/16.jpg" alt="Awesome Image"></a>
                                     
                                    
                                 </div>
                             </div>
                             <!--End single project style1-->
+
+                             <!--Start single project style1-->
+                            <div class="single-project-style2">
+                                <div class="img-holder">
+                                    <a href="#"><img src="<?php echo base_url().'assets/'?>images/konten/17.jpg" alt="Awesome Image"></a>
+                                    
+                                   
+                                </div>
+                            </div>
+                            <!--End single project style1-->
+
+                             <!--Start single project style1-->
+                            <div class="single-project-style2">
+                                <div class="img-holder">
+                                    <a href="#"><img src="<?php echo base_url().'assets/'?>images/konten/18.jpg" alt="Awesome Image"></a>
+                                    
+                                   
+                                </div>
+                            </div>
+                            <!--End single project style1-->
+
+                      
                             <!--Start single project style1-->
                             <div class="single-project-style2">
                                 <div class="img-holder">
@@ -413,7 +437,7 @@
         
 
         <!--Start breadcrumb area-->
-        <section class="breadcrumb-area style2" style="background-image: url(<?php echo base_url().'assets/'?>images/spandukkorpri.jpg);">
+        <section class="breadcrumb-area style2" style="background-image: url(<?php echo base_url().'assets/'?>images/kintb.jpg);">
             <div class="container">
                 <div class="row">
                     <div class="col-xl-12">

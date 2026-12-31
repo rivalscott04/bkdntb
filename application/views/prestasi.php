@@ -27,6 +27,26 @@
               
                 </ul>
                 <div class="row filter-layout masonary-layout">
+
+                 <!-- Start single project item-->
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 filter-item prov">
+                        <div class="single-project-style5">
+                            <div class="img-holder">
+                                <div class="inner">
+                                    <img src="<?php echo base_url().'assets/'?>images/Piagam 2026.jpg" alt="piagam">
+                                    <div class="overlay-box">
+                                        <div class="box">
+                                            <div class="link">
+                                                <a href="<?php echo base_url().'assets/'?>images/Piagam 2026.jpg"><span class="icon-out"></span></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                           
+                        </div>
+                    </div>
+                    <!--End single project item -->
 					 <!-- Start single project item-->
                     <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 filter-item prov">
                         <div class="single-project-style5">
